@@ -5,3 +5,4 @@
 ちぇん氏に[教えてもらった](https://forum.civa.jp/viewtopic.php?f=6&t=200)。
 # 使い方
 #load:standardにckj00:id/loadを、ckj00:root/player/preにckj00:id/tickを登録する。
+プレイヤーIDはスコアボードckj00.idの@sとかに入っている

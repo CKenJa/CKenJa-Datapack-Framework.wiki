@@ -3,6 +3,7 @@
 * [Changes](changes)
 * [Features](features)
 * [Convetion](convetion)
+* [Contributing](Contributing)
 # Modules
 * [Root](root)
 * [Data](data)

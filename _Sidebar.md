@@ -7,7 +7,7 @@
 # Modules
 * [Root](root)
 * [Data](data)
-  * [ID](id)
+* [ID](id)
 * [Score](score)
 * [Team](team)
 * [Data Tag](datatag)

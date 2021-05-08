@@ -4,7 +4,7 @@
 
 # 必須事項
 * [Lantern load](https://github.com/LanternMC/Load)をつかってload関数を呼び出す
-* uninstall関数を作り、関数ckj00:uninstallを呼び出す
+* uninstall関数を作り、関数ckj00:uninstall/を呼び出す
 * load:loadから呼び出されるload関数を作り、関数ckj00:installを呼び出す
 
 # 推奨事項

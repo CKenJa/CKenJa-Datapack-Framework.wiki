@@ -9,6 +9,7 @@
 # Modules
 * [Root](root)
 * [Data](data)
+  * [Uninstall](uninstall)
 * [ID](id)
 * [Score](score)
 * [Team](team)

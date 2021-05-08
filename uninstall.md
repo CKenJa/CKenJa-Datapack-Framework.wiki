@@ -10,7 +10,7 @@
 
 # 使い方
 
-前提: dataモジュール
+前提: data、root
 - ckj00:uninstall/loadを#ckj00:data/loadに登録する
 - フレームワークの各モジュールのアンインストール関数をckj00:data/uninstallに登録する
 - アプリケーションのload関数でckj00:uninstall/installを呼び出す

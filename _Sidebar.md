@@ -4,8 +4,8 @@
 * [Features](features)
 * [Convetion](convetion)
 * [Contributing](Contributing)
-* [To Be Added](To Be Added)
-* [Create Module](Create Module)
+* [To Be Added](To_Be_Added)
+* [Create Module](Create_Module)
 # Modules
 * [Root](root)
 * [Data](data)

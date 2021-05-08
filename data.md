@@ -12,19 +12,22 @@
 
 ### 登録
 ckj00:data/load/[数値]という名前の関数を用意する。
+
 例: ckj00:data/load/-32
+
 その関数の中に以下のコマンドを記載する。
-`#> ckj00:data/load/[数値]`
-`#`
-`#@within #ckj00:data/load`
-``
-`scoreboard players set #[数値] ckj02_data [数値]`
+    #> ckj00:data/load/[数値]
+    #
+    #@within #ckj00:data/load 
+    scoreboard players set #[数値] ckj02_data [数値]
 この関数を、#ckj00:data/loadに登録する。
 
 ## 一時データ/引数/返り値
 ### 注意
 別の関数を呼び出すなどすると、一時データが上書きされてしまう恐れがある。
+
 以下のいずれかまたは効果的な方法で対策を行うこと
+
 * 1つの関数内でのみ使う
 * ダミープレイヤーに名前空間をつけて使う
 
@@ -35,4 +38,5 @@ ckj00:data/load/[数値]という名前の関数を用意する。
 
 ## その他データ
 時刻などのデータは#ckj00:root/preに登録したckj00:data/tick/内の関数で毎tick取得する。
+
 今の所特にないので出来たら記載する。

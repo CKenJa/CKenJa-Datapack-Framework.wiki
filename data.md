@@ -16,10 +16,12 @@ ckj00:data/load/[数値]という名前の関数を用意する。
 例: ckj00:data/load/-32
 
 その関数の中に以下のコマンドを記載する。
-    #> ckj00:data/load/[数値]
-    #
-    #@within #ckj00:data/load 
-    scoreboard players set #[数値] ckj02_data [数値]
+```
+#> ckj00:data/load/[数値]
+#
+#@within #ckj00:data/load
+scoreboard players set #[数値] ckj02_data [数値]
+```
 この関数を、#ckj00:data/loadに登録する。
 
 ## 一時データ/引数/返り値

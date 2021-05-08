@@ -4,6 +4,8 @@
 * [Features](features)
 * [Convetion](convetion)
 * [Contributing](Contributing)
+* [To Be Added](To Be Added)
+* [Create Module](Create Module)
 # Modules
 * [Root](root)
 * [Data](data)
@@ -14,4 +16,3 @@
 * [Predicate](predicate)
 * [LootTable](loottable)
 * [Tag](tag)
-* [To Be Add](To Be Add)
